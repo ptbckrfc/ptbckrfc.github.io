@@ -512,7 +512,7 @@
             </li>
             <li>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-              <span><b>Assist:</b> Andri (3), Tenmay (1), Sambo (1), Fiki (1)</span>
+              <span><b>Assist:</b> Andri (3), Tenmay (1), Sambo (1), Fiki (1), Ade (1)</span>
             </li>
             <li>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
@@ -1204,8 +1204,8 @@
         <ol class="hof-list">
           <li><span class="medal" aria-hidden="true">🥇</span><span class="rank-name"><strong>Andri</strong></span><span class="rank-val"><strong>5</strong><span>Assist</span></span></li>
           <li><span class="medal" aria-hidden="true">🥈</span><span class="rank-name"><strong>Tenmay</strong></span><span class="rank-val"><strong>3</strong><span>Assist</span></span></li>
-          <li><span class="medal" aria-hidden="true">🥉</span><span class="rank-name"><strong>Rehan</strong></span><span class="rank-val"><strong>1</strong><span>Assist</span></span></li>
-          <li><span class="medal num" aria-hidden="true">4</span><span class="rank-name"><strong>Ade</strong></span><span class="rank-val"><strong>1</strong><span>Assist</span></span></li>
+          <li><span class="medal" aria-hidden="true">🥉</span><span class="rank-name"><strong>Ade</strong></span><span class="rank-val"><strong>2</strong><span>Assist</span></span></li>
+          <li><span class="medal num" aria-hidden="true">4</span><span class="rank-name"><strong>Rehan</strong></span><span class="rank-val"><strong>1</strong><span>Assist</span></span></li>
           <li><span class="medal num" aria-hidden="true">5</span><span class="rank-name"><strong>Sambo</strong></span><span class="rank-val"><strong>1</strong><span>Assist</span></span></li>
         </ol>
       </article>
@@ -1352,7 +1352,7 @@
     { name: "Rehan", main: 3, gol: 2, assist: 1, poin: 3 },
     { name: "Fiki", main: 1, gol: 2, assist: 1, poin: 3 },
     { name: "Elbi", main: 2, gol: 2, assist: 0, poin: 2 },
-    { name: "Ade", main: 2, gol: 1, assist: 1, poin: 2 },
+    { name: "Ade", main: 2, gol: 1, assist: 2, poin: 3 },
     { name: "Sambo", main: 2, gol: 1, assist: 1, poin: 2 },
     { name: "Nandi", main: 2, gol: 2, assist: 0, poin: 2 },
     { name: "Yogi", main: 2, gol: 1, assist: 0, poin: 1 },
@@ -1386,6 +1386,7 @@
   function renderTop(elId, key, label){
     var sorted = PLAYERS.slice().sort(function(a,b){
       if(b[key] !== a[key]) return b[key]-a[key];
+      if(key === 'assist' && b.main !== a.main) return b.main-a.main;
       if(b.poin !== a.poin) return b.poin-a.poin;
       return a.name.localeCompare(b.name);
     }).slice(0,5);
