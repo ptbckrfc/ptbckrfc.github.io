@@ -315,7 +315,8 @@
 
   footer{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12.5px;line-height:1.7}
   footer strong{color:var(--text)}
-  .visit-counter{display:flex;justify-content:center;padding:4px 0 2px}
+  .visit-counter{display:flex;justify-content:center;align-items:center;gap:8px;padding:4px 0 2px}
+  .visit-counter .vc-label{font-size:12.5px;font-weight:700;color:var(--muted)}
   .visit-counter img{display:block;height:22px;width:auto}
 
   /* Modal / detail */
@@ -633,7 +634,8 @@
   </section>
 
   <div class="visit-counter">
-    <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fptbckrfc.github.io%2F&count_bg=%231E88E5&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Total+Kunjungan&edge_flat=false" alt="Total Kunjungan" loading="lazy" />
+    <span class="vc-label">Counter Visitor</span>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=ptbckrfc.github.io" alt="Counter Visitor" loading="lazy" />
   </div>
 
   </div><!-- /panel-beranda -->
